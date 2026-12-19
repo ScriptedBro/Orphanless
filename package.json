@@ -1,0 +1,17 @@
+{
+  "name": "orphanless",
+  "version": "0.1.0",
+  "private": true,
+  "description": "The deposit inbox for Stellar smart accounts",
+  "license": "MIT",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "check:scaffold": "find . -path ./node_modules -prune -o -type f -print | sort"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
